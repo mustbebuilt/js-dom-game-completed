@@ -1,60 +1,49 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Javascript Events</title>
-<meta name="Keywords" content="Javascript Events">
-<meta name="Description" content="Javascript Events">
-<meta name="viewport" content="width=device-width, maximum-scale=1.0, minimum-scale=1.0, initial-scale=1">
-<link href="http://fonts.googleapis.com/css?family=Gudea" rel="stylesheet" type="text/css">
-
-<link rel="stylesheet" type="text/css" href="css/mobileFirst.css">
-<link rel="stylesheet" type="text/css" media="only screen and (min-width:601px)" href="css/main.css">
-<script src="js/main.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript DOM Game</title>
+  <meta name="description" content="A simple DOM-based animation and events game built with HTML, CSS, and JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gudea:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/mobileFirst.css">
+  <link rel="stylesheet" media="only screen and (min-width: 601px)" href="css/main.css">
+  <script src="js/main.js" defer></script>
 </head>
-
 <body>
+  <div class="container">
+    <header>
+      <div id="logo">
+        <h1>JavaScript DOM Game</h1>
+      </div>
+    </header>
 
-<div class="container">
-	<header>
-		<div id="logo">
-        <h2>Javascript Game</h2>
-		</div>
-	</header>
-	<div class="page">
-		
+    <main class="page">
+      <div class="controls">
+        <button id="startGameBtn" type="button">Start Game</button>
+        <label class="stat" for="difficulty">
+          Difficulty:
+          <select id="difficulty">
+            <option value="easy">Easy (8)</option>
+            <option value="normal" selected>Normal (12)</option>
+            <option value="hard">Hard (20)</option>
+          </select>
+        </label>
+        <span class="stat">Time Taken: <time id="timer">0:00</time></span>
+        <span class="stat">Best Time: <time id="bestTime">--:--</time></span>
+        <span class="stat">Number Found: <span id="found">0</span></span>
+      </div>
 
-        
-      <p>
-      <button id="startGameBtn">Start Game</button>
-      Time Taken: <time>0:00</time>
-      Number Found: <span id="found">0</span>
-      </p>
-        <div class="playGround">
-        		<!--<div class="dot"></div>-->
-        </div>
-	
-	</div>
+      <div class="playGround">
+        <!-- <div class="dot"></div> -->
+      </div>
+    </main>
 
-	<footer>
-		<p>&copy; mustbebuilt.co.uk 2023</p>
-	</footer>
-</div>
-
+    <footer>
+      <p>&copy; mustbebuilt.co.uk</p>
+    </footer>
+  </div>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
