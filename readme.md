@@ -1,6 +1,6 @@
 # JavaScript DOM Game (Completed)
 
-A simple DOM-based animation and events game built with HTML, CSS, and vanilla JavaScript. Collect all the animated dots on the grid as quickly as possible.
+A simple DOM-based animation and events game built with HTML, CSS and vanilla JavaScript. Collect all the animated dots on the grid as quickly as possible.
 
 This repository is the completed version of the [js-dom-game](https://github.com/mustbebuilt/js-dom-game) lab, following the step-by-step [Wiki tutorial](https://github.com/mustbebuilt/js-dom-game/wiki) including all stretch challenges.
 
